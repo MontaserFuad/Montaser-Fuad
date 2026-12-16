@@ -32,6 +32,12 @@ A Python and Flask application for detecting suspicious credit card transactions
 
 [View project →](https://github.com/MontaserFuad/Moon_Ai)
 
+### Tahani Sewing Store — Arabic storefront
+
+A responsive Arabic RTL storefront for sewing, embroidery, and knitting supplies, built with React, TypeScript, Vite, and Tailwind CSS.
+
+[View project →](https://github.com/MontaserFuad/tahani-sewing-store)
+
 ## Tech stack
 
 - **Languages:** Python, HTML
@@ -55,5 +61,6 @@ I am interested in practical projects involving AI, backend development, data an
 
 [![Moon AI](https://github-readme-stats.vercel.app/api/pin/?username=MontaserFuad&repo=Moon_Ai&theme=transparent&hide_border=true)](https://github.com/MontaserFuad/Moon_Ai)
 [![Backend project](https://github-readme-stats.vercel.app/api/pin/?username=MontaserFuad&repo=Backendproject&theme=transparent&hide_border=true)](https://github.com/MontaserFuad/Backendproject)
+[![Tahani Sewing Store](https://github-readme-stats.vercel.app/api/pin/?username=MontaserFuad&repo=tahani-sewing-store&theme=transparent&hide_border=true)](https://github.com/MontaserFuad/tahani-sewing-store)
 
 </div>
